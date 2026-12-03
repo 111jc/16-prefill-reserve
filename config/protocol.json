@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "settings": {
+    "block": 8,
+    "queue": 128,
+    "slots": 16,
+    "timeout_ms": 900,
+    "ttft_ms": 85,
+    "itl_ms": 6,
+    "margin": 1
+  },
+  "dev_seeds": [
+    201,
+    202,
+    203
+  ],
+  "dev_n": 32,
+  "cpu_n": 32,
+  "sim_n": 64,
+  "cpu_seeds": [
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408
+  ],
+  "sim_seeds": [
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408
+  ],
+  "caps": [
+    16,
+    48
+  ],
+  "rates": [
+    30,
+    65,
+    100,
+    140
+  ],
+  "cpu_streams": [
+    "heavy-burst",
+    "azure"
+  ],
+  "primary_stream": "heavy-burst",
+  "primary_cap": 16,
+  "primary_rate": 100,
+  "primary_mode": "cpu",
+  "metric": "Done AND arrival-to-first <=85 ms AND nearest-rank within-request p95 consecutive emission gap <=6 ms. Singleton gap=0. Denominator max(N/offered_rate,last terminal - time zero).",
+  "minimum_goodput_delta_req_s": 3,
+  "fairness": "Short prompt <=24 tokens: lower paired 95% CI of attainment difference >= -0.02. All emitted token IDs must match unscheduled reference, including timeout prefixes.",
+  "capacity_rule": "Highest rate on contiguous tested prefix with >=90% attainment pooled over ALL offered requests at every point; below grid if first fails. No interpolation.",
+  "paired_interval": "Two-sided paired Student t, equal weight per seed, df=7. Primary comparator is highest mean dev goodput among seven tuned baseline families. Success requires lower goodput CI >3, fairness noninferiority, exact output, and a positive mean difference vs every held-out baseline. Secondary contrasts descriptive.",
+  "stop": "Complete the fixed 8 seeds per mode, 4 rates. No interim stopping or replacement of slow/failed runs. Partial infrastructure writes may resume only at complete seed boundaries. Hardware/site generalization is out of scope.",
+  "pilot": "Development seed 201, 24 requests, 30/65/100/140 req/s. Test seeds generated only after tuning freeze.",
+  "cost": "One checkpoint, CPU single BLAS thread, 64 total tokens and 16 resident requests maximum. Same dev cells and at most three parameter settings per family; native default has one. Frozen deadline margin inherited by the extensions and slots control.",
+  "tuning": "Mean simulated goodput across 3 disjoint dev seeds x 3 streams x 2 capacities at primary rate; first candidate breaks ties.",
+  "coverage": "History and calibration are disjoint. Select lowest percentile with >=90% coverage of surviving calibration landmarks. Physical reserve capped at fraction of total blocks and free after decode."
+}

@@ -1,0 +1,600 @@
+note: Running TeX ...
+(paper-en.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+
+LaTeX Font Warning: Font shape `TU/ptm/m/n' undefined
+(Font)              using `TU/lmr/m/n' instead on input line 503.
+
+Fontconfig error: Cannot load default config file: No such file: (null)
+-- Using 8.5in x 11in (letter) paper.
+-- Using DVI output.
+-- This is a 10 point document.
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/n' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/m/it' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/it' undefined
+(Font)              using `TU/ptm/bx/n' instead on input line 1090.
+
+) (style (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (booktabs.sty) (graphicx.sty (keyval.sty) (graphics.sty
+(trig.sty) (graphics.cfg) (xetex.def))) (fontspec.sty (xparse.sty (expl3.sty
+(l3backend-xetex.def))) (fontspec-xetex.sty (fontenc.sty) (fontspec.cfg)))warning: accessing absolute path `C:/WINDOWS/fonts\timesi.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `C:/WINDOWS/fonts\timesbd.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `C:/WINDOWS/fonts\times.ttf`; build may not be reproducible in other environments
+warning: accessing absolute path `C:/WINDOWS/fonts\timesbi.ttf`; build may not be reproducible in other environments
+
+(numbers) (review-numbers)) (common (main-rows) (mechanism-rows) (sim-rows))
+(paper-en.aux) (ts1cmr.fd)
+-- Lines per column: 56 (exact).
+(umsa.fd) (umsb.fd) [1]
+warning: paper-en.tex:48: Underfull \hbox (badness 1546) in paragraph at lines 47--48
+Underfull \hbox (badness 1546) in paragraph at lines 47--48
+[]\TU/TimesNewRoman(0)/m/n/10 The two bounded, low- and high-dispersion synthet
+ic
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2261) in paragraph at lines 65--66
+Underfull \hbox (badness 2261) in paragraph at lines 65--66
+[]\TU/TimesNewRoman(0)/m/n/10 Table I[] gives all baseline values. R exceeds C 
+by
+
+warning: paper-en.tex:66: Underfull \hbox (badness 1642) in paragraph at lines 65--66
+Underfull \hbox (badness 1642) in paragraph at lines 65--66
+\OT1/cmr/m/n/10 +5\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 98$ \TU/TimesNewRoman(0)/m/
+n/10 compliant req/s ($\OT1/cmr/m/n/10 +9\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 3[]$
+\TU/TimesNewRoman(0)/m/n/10 ), with a paired interval
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2922) in paragraph at lines 65--66
+Underfull \hbox (badness 2922) in paragraph at lines 65--66
+\TU/TimesNewRoman(0)/m/n/10 F, reaches 66.60 req/s. The R–F difference is $\OT1
+/cmr/m/n/10 +3\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 72$
+[2] [3] (paper-en.bbl)
+
+** Conference Paper **
+Before submitting the final camera ready copy, remember to:
+
+ 1. Manually equalize the lengths of two columns on the last page
+ of your paper;
+
+ 2. Ensure that any PostScript and/or PDF output post-processing
+ uses only Type 1 fonts and that every step in the generation
+ process uses the appropriate paper size.
+
+[4] (paper-en.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+(see the transcript file for additional information)
+Output written on paper-en.xdv (4 pages, 194052 bytes).
+Transcript written on paper-en.log.
+note: Running BibTeX on paper-en.aux ...
+-- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
+-- http://www.michaelshell.org/tex/ieeetran/bibtex/
+-- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
+
+Done.
+note: Rerunning TeX because bibtex was run ...
+(paper-en.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+
+LaTeX Font Warning: Font shape `TU/ptm/m/n' undefined
+(Font)              using `TU/lmr/m/n' instead on input line 503.
+
+-- Using 8.5in x 11in (letter) paper.
+-- Using DVI output.
+-- This is a 10 point document.
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/n' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/m/it' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/it' undefined
+(Font)              using `TU/ptm/bx/n' instead on input line 1090.
+
+) (style (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (booktabs.sty) (graphicx.sty (keyval.sty) (graphics.sty
+(trig.sty) (graphics.cfg) (xetex.def))) (fontspec.sty (xparse.sty (expl3.sty
+(l3backend-xetex.def))) (fontspec-xetex.sty (fontenc.sty) (fontspec.cfg)))
+(numbers) (review-numbers)) (common (main-rows) (mechanism-rows) (sim-rows))
+(paper-en.aux) (ts1cmr.fd)
+-- Lines per column: 56 (exact).
+(umsa.fd) (umsb.fd) [1]
+warning: paper-en.tex:48: Underfull \hbox (badness 1546) in paragraph at lines 47--48
+Underfull \hbox (badness 1546) in paragraph at lines 47--48
+[]\TU/TimesNewRoman(0)/m/n/10 The two bounded, low- and high-dispersion synthet
+ic
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2261) in paragraph at lines 65--66
+Underfull \hbox (badness 2261) in paragraph at lines 65--66
+[]\TU/TimesNewRoman(0)/m/n/10 Table I[] gives all baseline values. R exceeds C 
+by
+
+warning: paper-en.tex:66: Underfull \hbox (badness 1642) in paragraph at lines 65--66
+Underfull \hbox (badness 1642) in paragraph at lines 65--66
+\OT1/cmr/m/n/10 +5\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 98$ \TU/TimesNewRoman(0)/m/
+n/10 compliant req/s ($\OT1/cmr/m/n/10 +9\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 3[]$
+\TU/TimesNewRoman(0)/m/n/10 ), with a paired interval
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2922) in paragraph at lines 65--66
+Underfull \hbox (badness 2922) in paragraph at lines 65--66
+\TU/TimesNewRoman(0)/m/n/10 F, reaches 66.60 req/s. The R–F difference is $\OT1
+/cmr/m/n/10 +3\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 72$
+[2] [3] (paper-en.bbl)
+
+** Conference Paper **
+Before submitting the final camera ready copy, remember to:
+
+ 1. Manually equalize the lengths of two columns on the last page
+ of your paper;
+
+ 2. Ensure that any PostScript and/or PDF output post-processing
+ uses only Type 1 fonts and that every step in the generation
+ process uses the appropriate paper size.
+
+[4] (paper-en.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+(see the transcript file for additional information)
+Output written on paper-en.xdv (4 pages, 194052 bytes).
+Transcript written on paper-en.log.
+warning: internal consistency problem when checking if paper-en.bbl changed
+note: Rerunning TeX because "paper-en.bbl" changed ...
+(paper-en.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+
+LaTeX Font Warning: Font shape `TU/ptm/m/n' undefined
+(Font)              using `TU/lmr/m/n' instead on input line 503.
+
+-- Using 8.5in x 11in (letter) paper.
+-- Using DVI output.
+-- This is a 10 point document.
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/n' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/m/it' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/it' undefined
+(Font)              using `TU/ptm/bx/n' instead on input line 1090.
+
+) (style (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (booktabs.sty) (graphicx.sty (keyval.sty) (graphics.sty
+(trig.sty) (graphics.cfg) (xetex.def))) (fontspec.sty (xparse.sty (expl3.sty
+(l3backend-xetex.def))) (fontspec-xetex.sty (fontenc.sty) (fontspec.cfg)))
+(numbers) (review-numbers)) (common (main-rows) (mechanism-rows) (sim-rows))
+(paper-en.aux) (ts1cmr.fd)
+-- Lines per column: 56 (exact).
+(umsa.fd) (umsb.fd) [1]
+warning: paper-en.tex:48: Underfull \hbox (badness 1546) in paragraph at lines 47--48
+Underfull \hbox (badness 1546) in paragraph at lines 47--48
+[]\TU/TimesNewRoman(0)/m/n/10 The two bounded, low- and high-dispersion synthet
+ic
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2261) in paragraph at lines 65--66
+Underfull \hbox (badness 2261) in paragraph at lines 65--66
+[]\TU/TimesNewRoman(0)/m/n/10 Table I[] gives all baseline values. R exceeds C 
+by
+
+warning: paper-en.tex:66: Underfull \hbox (badness 1642) in paragraph at lines 65--66
+Underfull \hbox (badness 1642) in paragraph at lines 65--66
+\OT1/cmr/m/n/10 +5\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 98$ \TU/TimesNewRoman(0)/m/
+n/10 compliant req/s ($\OT1/cmr/m/n/10 +9\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 3[]$
+\TU/TimesNewRoman(0)/m/n/10 ), with a paired interval
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2922) in paragraph at lines 65--66
+Underfull \hbox (badness 2922) in paragraph at lines 65--66
+\TU/TimesNewRoman(0)/m/n/10 F, reaches 66.60 req/s. The R–F difference is $\OT1
+/cmr/m/n/10 +3\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 72$
+[2] [3] (paper-en.bbl)
+
+** Conference Paper **
+Before submitting the final camera ready copy, remember to:
+
+ 1. Manually equalize the lengths of two columns on the last page
+ of your paper;
+
+ 2. Ensure that any PostScript and/or PDF output post-processing
+ uses only Type 1 fonts and that every step in the generation
+ process uses the appropriate paper size.
+
+[4] (paper-en.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+(see the transcript file for additional information)
+Output written on paper-en.xdv (4 pages, 194052 bytes).
+Transcript written on paper-en.log.
+warning: internal consistency problem when checking if paper-en.bbl changed
+note: Rerunning TeX because "paper-en.bbl" changed ...
+(paper-en.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+
+LaTeX Font Warning: Font shape `TU/ptm/m/n' undefined
+(Font)              using `TU/lmr/m/n' instead on input line 503.
+
+-- Using 8.5in x 11in (letter) paper.
+-- Using DVI output.
+-- This is a 10 point document.
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/n' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/m/it' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/it' undefined
+(Font)              using `TU/ptm/bx/n' instead on input line 1090.
+
+) (style (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (booktabs.sty) (graphicx.sty (keyval.sty) (graphics.sty
+(trig.sty) (graphics.cfg) (xetex.def))) (fontspec.sty (xparse.sty (expl3.sty
+(l3backend-xetex.def))) (fontspec-xetex.sty (fontenc.sty) (fontspec.cfg)))
+(numbers) (review-numbers)) (common (main-rows) (mechanism-rows) (sim-rows))
+(paper-en.aux) (ts1cmr.fd)
+-- Lines per column: 56 (exact).
+(umsa.fd) (umsb.fd) [1]
+warning: paper-en.tex:48: Underfull \hbox (badness 1546) in paragraph at lines 47--48
+Underfull \hbox (badness 1546) in paragraph at lines 47--48
+[]\TU/TimesNewRoman(0)/m/n/10 The two bounded, low- and high-dispersion synthet
+ic
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2261) in paragraph at lines 65--66
+Underfull \hbox (badness 2261) in paragraph at lines 65--66
+[]\TU/TimesNewRoman(0)/m/n/10 Table I[] gives all baseline values. R exceeds C 
+by
+
+warning: paper-en.tex:66: Underfull \hbox (badness 1642) in paragraph at lines 65--66
+Underfull \hbox (badness 1642) in paragraph at lines 65--66
+\OT1/cmr/m/n/10 +5\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 98$ \TU/TimesNewRoman(0)/m/
+n/10 compliant req/s ($\OT1/cmr/m/n/10 +9\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 3[]$
+\TU/TimesNewRoman(0)/m/n/10 ), with a paired interval
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2922) in paragraph at lines 65--66
+Underfull \hbox (badness 2922) in paragraph at lines 65--66
+\TU/TimesNewRoman(0)/m/n/10 F, reaches 66.60 req/s. The R–F difference is $\OT1
+/cmr/m/n/10 +3\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 72$
+[2] [3] (paper-en.bbl)
+
+** Conference Paper **
+Before submitting the final camera ready copy, remember to:
+
+ 1. Manually equalize the lengths of two columns on the last page
+ of your paper;
+
+ 2. Ensure that any PostScript and/or PDF output post-processing
+ uses only Type 1 fonts and that every step in the generation
+ process uses the appropriate paper size.
+
+[4] (paper-en.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+(see the transcript file for additional information)
+Output written on paper-en.xdv (4 pages, 194052 bytes).
+Transcript written on paper-en.log.
+warning: internal consistency problem when checking if paper-en.bbl changed
+note: Rerunning TeX because "paper-en.bbl" changed ...
+(paper-en.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+
+LaTeX Font Warning: Font shape `TU/ptm/m/n' undefined
+(Font)              using `TU/lmr/m/n' instead on input line 503.
+
+-- Using 8.5in x 11in (letter) paper.
+-- Using DVI output.
+-- This is a 10 point document.
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/n' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/m/it' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/it' undefined
+(Font)              using `TU/ptm/bx/n' instead on input line 1090.
+
+) (style (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (booktabs.sty) (graphicx.sty (keyval.sty) (graphics.sty
+(trig.sty) (graphics.cfg) (xetex.def))) (fontspec.sty (xparse.sty (expl3.sty
+(l3backend-xetex.def))) (fontspec-xetex.sty (fontenc.sty) (fontspec.cfg)))
+(numbers) (review-numbers)) (common (main-rows) (mechanism-rows) (sim-rows))
+(paper-en.aux) (ts1cmr.fd)
+-- Lines per column: 56 (exact).
+(umsa.fd) (umsb.fd) [1]
+warning: paper-en.tex:48: Underfull \hbox (badness 1546) in paragraph at lines 47--48
+Underfull \hbox (badness 1546) in paragraph at lines 47--48
+[]\TU/TimesNewRoman(0)/m/n/10 The two bounded, low- and high-dispersion synthet
+ic
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2261) in paragraph at lines 65--66
+Underfull \hbox (badness 2261) in paragraph at lines 65--66
+[]\TU/TimesNewRoman(0)/m/n/10 Table I[] gives all baseline values. R exceeds C 
+by
+
+warning: paper-en.tex:66: Underfull \hbox (badness 1642) in paragraph at lines 65--66
+Underfull \hbox (badness 1642) in paragraph at lines 65--66
+\OT1/cmr/m/n/10 +5\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 98$ \TU/TimesNewRoman(0)/m/
+n/10 compliant req/s ($\OT1/cmr/m/n/10 +9\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 3[]$
+\TU/TimesNewRoman(0)/m/n/10 ), with a paired interval
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2922) in paragraph at lines 65--66
+Underfull \hbox (badness 2922) in paragraph at lines 65--66
+\TU/TimesNewRoman(0)/m/n/10 F, reaches 66.60 req/s. The R–F difference is $\OT1
+/cmr/m/n/10 +3\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 72$
+[2] [3] (paper-en.bbl)
+
+** Conference Paper **
+Before submitting the final camera ready copy, remember to:
+
+ 1. Manually equalize the lengths of two columns on the last page
+ of your paper;
+
+ 2. Ensure that any PostScript and/or PDF output post-processing
+ uses only Type 1 fonts and that every step in the generation
+ process uses the appropriate paper size.
+
+[4] (paper-en.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+(see the transcript file for additional information)
+Output written on paper-en.xdv (4 pages, 194052 bytes).
+Transcript written on paper-en.log.
+warning: internal consistency problem when checking if paper-en.bbl changed
+note: Rerunning TeX because "paper-en.bbl" changed ...
+(paper-en.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+
+LaTeX Font Warning: Font shape `TU/ptm/m/n' undefined
+(Font)              using `TU/lmr/m/n' instead on input line 503.
+
+-- Using 8.5in x 11in (letter) paper.
+-- Using DVI output.
+-- This is a 10 point document.
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/n' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/m/it' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/it' undefined
+(Font)              using `TU/ptm/bx/n' instead on input line 1090.
+
+) (style (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (booktabs.sty) (graphicx.sty (keyval.sty) (graphics.sty
+(trig.sty) (graphics.cfg) (xetex.def))) (fontspec.sty (xparse.sty (expl3.sty
+(l3backend-xetex.def))) (fontspec-xetex.sty (fontenc.sty) (fontspec.cfg)))
+(numbers) (review-numbers)) (common (main-rows) (mechanism-rows) (sim-rows))
+(paper-en.aux) (ts1cmr.fd)
+-- Lines per column: 56 (exact).
+(umsa.fd) (umsb.fd) [1]
+warning: paper-en.tex:48: Underfull \hbox (badness 1546) in paragraph at lines 47--48
+Underfull \hbox (badness 1546) in paragraph at lines 47--48
+[]\TU/TimesNewRoman(0)/m/n/10 The two bounded, low- and high-dispersion synthet
+ic
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2261) in paragraph at lines 65--66
+Underfull \hbox (badness 2261) in paragraph at lines 65--66
+[]\TU/TimesNewRoman(0)/m/n/10 Table I[] gives all baseline values. R exceeds C 
+by
+
+warning: paper-en.tex:66: Underfull \hbox (badness 1642) in paragraph at lines 65--66
+Underfull \hbox (badness 1642) in paragraph at lines 65--66
+\OT1/cmr/m/n/10 +5\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 98$ \TU/TimesNewRoman(0)/m/
+n/10 compliant req/s ($\OT1/cmr/m/n/10 +9\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 3[]$
+\TU/TimesNewRoman(0)/m/n/10 ), with a paired interval
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2922) in paragraph at lines 65--66
+Underfull \hbox (badness 2922) in paragraph at lines 65--66
+\TU/TimesNewRoman(0)/m/n/10 F, reaches 66.60 req/s. The R–F difference is $\OT1
+/cmr/m/n/10 +3\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 72$
+[2] [3] (paper-en.bbl)
+
+** Conference Paper **
+Before submitting the final camera ready copy, remember to:
+
+ 1. Manually equalize the lengths of two columns on the last page
+ of your paper;
+
+ 2. Ensure that any PostScript and/or PDF output post-processing
+ uses only Type 1 fonts and that every step in the generation
+ process uses the appropriate paper size.
+
+[4] (paper-en.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+(see the transcript file for additional information)
+Output written on paper-en.xdv (4 pages, 194052 bytes).
+Transcript written on paper-en.log.
+warning: internal consistency problem when checking if paper-en.bbl changed
+note: Rerunning TeX because "paper-en.bbl" changed ...
+(paper-en.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+
+LaTeX Font Warning: Font shape `TU/ptm/m/n' undefined
+(Font)              using `TU/lmr/m/n' instead on input line 503.
+
+-- Using 8.5in x 11in (letter) paper.
+-- Using DVI output.
+-- This is a 10 point document.
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/n' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/m/it' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/it' undefined
+(Font)              using `TU/ptm/bx/n' instead on input line 1090.
+
+) (style (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (booktabs.sty) (graphicx.sty (keyval.sty) (graphics.sty
+(trig.sty) (graphics.cfg) (xetex.def))) (fontspec.sty (xparse.sty (expl3.sty
+(l3backend-xetex.def))) (fontspec-xetex.sty (fontenc.sty) (fontspec.cfg)))
+(numbers) (review-numbers)) (common (main-rows) (mechanism-rows) (sim-rows))
+(paper-en.aux) (ts1cmr.fd)
+-- Lines per column: 56 (exact).
+(umsa.fd) (umsb.fd) [1]
+warning: paper-en.tex:48: Underfull \hbox (badness 1546) in paragraph at lines 47--48
+Underfull \hbox (badness 1546) in paragraph at lines 47--48
+[]\TU/TimesNewRoman(0)/m/n/10 The two bounded, low- and high-dispersion synthet
+ic
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2261) in paragraph at lines 65--66
+Underfull \hbox (badness 2261) in paragraph at lines 65--66
+[]\TU/TimesNewRoman(0)/m/n/10 Table I[] gives all baseline values. R exceeds C 
+by
+
+warning: paper-en.tex:66: Underfull \hbox (badness 1642) in paragraph at lines 65--66
+Underfull \hbox (badness 1642) in paragraph at lines 65--66
+\OT1/cmr/m/n/10 +5\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 98$ \TU/TimesNewRoman(0)/m/
+n/10 compliant req/s ($\OT1/cmr/m/n/10 +9\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 3[]$
+\TU/TimesNewRoman(0)/m/n/10 ), with a paired interval
+
+warning: paper-en.tex:66: Underfull \hbox (badness 2922) in paragraph at lines 65--66
+Underfull \hbox (badness 2922) in paragraph at lines 65--66
+\TU/TimesNewRoman(0)/m/n/10 F, reaches 66.60 req/s. The R–F difference is $\OT1
+/cmr/m/n/10 +3\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 72$
+[2] [3] (paper-en.bbl)
+
+** Conference Paper **
+Before submitting the final camera ready copy, remember to:
+
+ 1. Manually equalize the lengths of two columns on the last page
+ of your paper;
+
+ 2. Ensure that any PostScript and/or PDF output post-processing
+ uses only Type 1 fonts and that every step in the generation
+ process uses the appropriate paper size.
+
+[4] (paper-en.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+(see the transcript file for additional information)
+Output written on paper-en.xdv (4 pages, 194052 bytes).
+Transcript written on paper-en.log.
+warning: internal consistency problem when checking if paper-en.bbl changed
+warning: TeX rerun seems needed, but stopping at 6 passes
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+warning: open of input C:/WINDOWS/fonts\times.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\times.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\times.ttf:0-0-GID failed
+caused by: access to the path `C:/WINDOWS/fonts\times.ttf:0-0-GID` is forbidden
+warning: open of input C:/WINDOWS/fonts\times.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\times.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\times.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\times.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\timesbi.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\timesbi.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\timesbi.ttf:0-0-GID failed
+caused by: access to the path `C:/WINDOWS/fonts\timesbi.ttf:0-0-GID` is forbidden
+warning: open of input C:/WINDOWS/fonts\timesbd.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\timesbd.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\timesbd.ttf:0-0-GID failed
+caused by: access to the path `C:/WINDOWS/fonts\timesbd.ttf:0-0-GID` is forbidden
+warning: open of input C:/WINDOWS/fonts\times.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\times.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\timesi.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\timesi.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\timesi.ttf:0-0-GID failed
+caused by: access to the path `C:/WINDOWS/fonts\timesi.ttf:0-0-GID` is forbidden
+warning: open of input C:/WINDOWS/fonts\times.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\times.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\timesbd.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\timesbd.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\times.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\times.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\times.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\times.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\timesbd.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\timesbd.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\timesi.ttf/rsrc failed
+caused by: access to the path `C:/WINDOWS/fonts\timesi.ttf/rsrc` is forbidden
+warning: open of input C:/WINDOWS/fonts\times.ttf:0-UCS32-Add failed
+caused by: access to the path `C:/WINDOWS/fonts\times.ttf:0-UCS32-Add` is forbidden
+warning: open of input C:/WINDOWS/fonts\timesbi.ttf:0-UCS32-Add failed
+caused by: access to the path `C:/WINDOWS/fonts\timesbi.ttf:0-UCS32-Add` is forbidden
+warning: open of input C:/WINDOWS/fonts\timesbd.ttf:0-UCS32-Add failed
+caused by: access to the path `C:/WINDOWS/fonts\timesbd.ttf:0-UCS32-Add` is forbidden
+warning: open of input C:/WINDOWS/fonts\timesi.ttf:0-UCS32-Add failed
+caused by: access to the path `C:/WINDOWS/fonts\timesi.ttf:0-UCS32-Add` is forbidden
+[1][2][3][4]186582 bytes written
+note: Writing `paper-en.log` (14.66 KiB)
+note: Writing `paper-en.bbl` (2.73 KiB)
+note: Writing `paper-en.aux` (3.56 KiB)
+note: Writing `paper-en.pdf` (182.21 KiB)
+note: Writing `paper-en.blg` (383 B)

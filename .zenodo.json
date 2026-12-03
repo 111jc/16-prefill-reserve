@@ -1,0 +1,28 @@
+{
+  "upload_type": "software",
+  "title": "Does Reserving KV Pages Improve Deadline-Aware Chunked Prefill? Reproducibility Package",
+  "version": "v1.0.0",
+  "publication_date": "2026-12-03",
+  "creators": [
+    {
+      "name": "Liang, Jiacong"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "description": "Versioned research software and replication materials by Jiacong Liang (梁家聪), including English and Chinese editions of the same research report. The package evaluates conditional KV-page reservation against seven local controls at identical latency targets. One CPU study and a trace-driven simulation bound the interpretation of the inconclusive primary comparison. Raw data, an independently timed review repeat, checksums, a serial output oracle and Lean 4 verification are provided. Original code and proofs are MIT licensed. The papers and original figures are CC BY 4.0. The Azure length trace, model weights and reference implementation retain their stated terms. The DOI identifies this software package.",
+  "keywords": [
+    "language model serving",
+    "KV cache",
+    "chunked prefill",
+    "goodput",
+    "reproducibility",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/111jc/16-prefill-reserve/tree/v1.0.0",
+      "relation": "isSupplementTo"
+    }
+  ]
+}

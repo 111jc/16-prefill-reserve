@@ -1,0 +1,30 @@
+{
+  "basis": "Local filesystem timestamps; order record, not external registration.",
+  "entries": [
+    {
+      "file": "results/profile.json",
+      "last_write_utc": "2026-12-02T11:33:14.720030+00:00",
+      "sha256": "cbe93cbc0c65dbcbb5eb0aeb1d337262c643799a84e6cf507c7639ae0e779d51"
+    },
+    {
+      "file": "results/pilot.csv",
+      "last_write_utc": "2026-12-02T11:34:38.340475+00:00",
+      "sha256": "ec150f62eb3e753331d1cd44196059539a32df9cf2b7afaf44048b22b9e4390b"
+    },
+    {
+      "file": "config/protocol.json",
+      "last_write_utc": "2026-12-02T11:35:46.890257+00:00",
+      "sha256": "3fafa64d21450f5eb08f530da15793c92c4df624c6c2134ecdf09187f653ca18"
+    },
+    {
+      "file": "results/frozen.json",
+      "last_write_utc": "2026-12-02T11:36:39.049822+00:00",
+      "sha256": "beadb9384f196d11c0e4ce0cd0466aeef8c3d4423ff9deb52c9707c8388c45f4"
+    },
+    {
+      "file": "results/raw/cpu/401.jsonl.gz",
+      "last_write_utc": "2026-12-02T11:37:30.603370+00:00",
+      "sha256": "8931b76f59c984696f36b81963e049a8833217d68afcdba3cbfb5f091d8bd993"
+    }
+  ]
+}

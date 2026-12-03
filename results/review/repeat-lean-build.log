@@ -1,0 +1,4 @@
+ℹ [2/3] Built Reserve
+info: .\.\.\.\Reserve.lean:35:0: 'Reserve.pickedFits' depends on axioms: [propext]
+info: .\.\.\.\Reserve.lean:36:0: 'Reserve.currentBatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

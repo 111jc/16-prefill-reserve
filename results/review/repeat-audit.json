@@ -1,0 +1,13 @@
+{
+  "runs": 3072,
+  "cpu_output_sequences": 16384,
+  "cpu_full_completions": 11880,
+  "cpu_emitted_tokens": 158206,
+  "mismatched_sequences": 0,
+  "cpu_steps": 97157,
+  "steps_checked": 1373161,
+  "in_run_wall_seconds": {
+    "cpu": 590.4526671999998,
+    "sim": 120.08369270000016
+  }
+}

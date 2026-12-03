@@ -1,0 +1,58 @@
+{
+  "chosen": 0.7,
+  "history": 1536,
+  "cal": 960,
+  "rows": [
+    {
+      "tau": 0.5,
+      "landmarks": 2657,
+      "coverage": 0.6624012043658262
+    },
+    {
+      "tau": 0.6,
+      "landmarks": 2657,
+      "coverage": 0.7937523522770041
+    },
+    {
+      "tau": 0.7,
+      "landmarks": 2657,
+      "coverage": 0.9156943921716222
+    },
+    {
+      "tau": 0.8,
+      "landmarks": 2657,
+      "coverage": 0.9585999247271358
+    },
+    {
+      "tau": 0.85,
+      "landmarks": 2657,
+      "coverage": 0.9642453895370718
+    },
+    {
+      "tau": 0.9,
+      "landmarks": 2657,
+      "coverage": 0.9830636055701919
+    },
+    {
+      "tau": 0.95,
+      "landmarks": 2657,
+      "coverage": 0.998118178396688
+    },
+    {
+      "tau": 0.975,
+      "landmarks": 2657,
+      "coverage": 0.998118178396688
+    },
+    {
+      "tau": 0.99,
+      "landmarks": 2657,
+      "coverage": 0.9984945427173504
+    },
+    {
+      "tau": 1.0,
+      "landmarks": 2657,
+      "coverage": 1.0
+    }
+  ],
+  "seconds": 0.1017444000026444
+}

@@ -1,0 +1,77 @@
+\input{main-rows}
+\input{mechanism-rows}
+\input{sim-rows}
+\newcommand{\bi}[2]{\ifcn #2\else #1\fi}
+\newcommand{\eqcharge}{%
+ \begin{equation}
+ A(x,c)=\left\lceil (x+c)/B\right\rceil-\left\lceil x/B\right\rceil .
+ \label{eq:charge}
+ \end{equation}}
+\newcommand{\eqreserve}{%
+ \begin{equation}
+ H=\min\left\{F-D,\lfloor\alpha K\rfloor,
+         \sum_{i\in I} A(x_i+1,q_i-1)\right\}.
+ \label{eq:reserve}
+ \end{equation}}
+\newcommand{\eqadmit}{%
+ \begin{align}
+ D+A(x_p,c)+H &\leq F, \label{eq:memory}\\
+ m\widehat T(|I|,c)&\leq\min_{i\in I}(\ell_i+\tau-t).
+ \label{eq:time}
+ \end{align}}
+\newcommand{\eqgood}{%
+ \begin{equation}
+ G=\frac{\sum_{j=1}^{N}
+ {\bf1}\{\mathrm{done}_j,\ T_j\le85,\ U_j\le6\}}
+ {\max(N/\lambda,\ t_{\rm last})}.
+ \label{eq:good}
+ \end{equation}}
+\newcommand{\mainTable}{%
+\begin{table}[t]
+\centering
+\caption{\bi{CPU, high-dispersion bursts, 16 pages, 100 offered req/s. $G$ and total throughput in req/s, joint attainment in percent, latencies in ms.}{CPU 高离散突发主测点（16 块、输入 100 请求/秒）。达标与总吞吐单位为请求/秒，达标率单位为 \%，延迟单位为毫秒。}}
+\label{tab:main}
+\footnotesize\setlength{\tabcolsep}{4.3pt}
+\begin{tabular}{lrrrrr}
+\toprule
+\bi{Policy}{策略} & $G$ & \bi{Total}{总吞吐} & \bi{Pass}{达标率} & TTFT$_{95}$ & ITL$_{95}$\\
+\midrule
+\mainRows
+\bottomrule
+\end{tabular}
+\end{table}}
+\newcommand{\mechTable}{%
+\begin{table}[t]
+\centering
+\caption{\bi{Mechanism at the CPU primary point. Active decoders, held pages, evictions, replayed tokens, and p95 queue-to-first-service time (ms).}{CPU 主测点的解码并发、预留块、抢占次数、重算词元及首次排队时间 p95（毫秒）。}}
+\label{tab:mech}
+\footnotesize\setlength{\tabcolsep}{4.1pt}
+\begin{tabular}{lrrrrr}
+\toprule
+\bi{Policy}{策略} & \bi{Active}{并发} & \bi{Held}{预留块} & \bi{Evict.}{抢占} & \bi{Replay}{重算} & \bi{Queue}{排队}\\
+\midrule
+\mechanismRows
+\bottomrule
+\end{tabular}
+\end{table}}
+\newcommand{\simTable}{%
+\begin{table}[t]
+\centering
+\caption{\bi{Simulated goodput at 100 req/s. C, R and the paired 95\% interval for R minus C are for 16 pages. The last column gives the difference at 48 pages (req/s).}{输入为 100 请求/秒时的模拟达标吞吐。C、R 及配对差的 95\% 区间对应 16 块，末列为 48 块时的差值（请求/秒）。}}
+\label{tab:sim}
+\footnotesize\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{lrrrrr}
+\toprule
+\bi{Stream}{流量} & C & R & $\Delta_{16}$ & \bi{95\% interval}{95\% 区间} & $\Delta_{48}$\\
+\midrule
+\simRows
+\bottomrule
+\end{tabular}
+\end{table}}
+\newcommand{\rateFigure}{%
+\begin{figure*}[t]
+\centering\includegraphics[width=.93\textwidth]{goodput.pdf}
+\caption{\bi{Original-session CPU goodput versus offered rate on (a) high-dispersion bursts and (b) the scaled Azure trace, 16 pages. D uses deadlines, F reserves fixed headroom, C uses a class estimate and R updates it during decoding. Shading is the pointwise 95\% run-mean interval for R. The gray diagonal denotes $G=\lambda$.}{16 个 KV 块下，原 CPU 测量的达标吞吐随开环输入速率的变化。（a）高离散突发流；（b）缩放后的 Azure 轨迹。D 仅看截止时间，F 留固定余量，C 使用类别估计，R 在解码期间更新估计。阴影为 R 各速率下运行均值的 95\% 区间，灰线表示 $G=\lambda$。}}
+\label{fig:rates}
+\end{figure*}}
+

@@ -1,0 +1,93 @@
+{
+  "archived": {
+    "recomputed": {
+      "cpu_runs": 512,
+      "cpu_arrivals": 16384,
+      "cpu_completions": 16384,
+      "cpu_tokens": 212864,
+      "cpu_steps": 144419,
+      "cpu_timeouts": 0,
+      "sim_runs": 2560,
+      "sim_arrivals": 163840,
+      "sim_completions": 163836,
+      "sim_tokens": 2053460,
+      "sim_steps": 1276004,
+      "sim_timeouts": 4
+    },
+    "paired_cells": 336,
+    "capacity_violations": 0,
+    "R_minus_C_goodput_and_short_attainment": {
+      "azure": [
+        [
+          -3.0481985968654373,
+          -9.968346411819724,
+          3.871949218088849
+        ],
+        [
+          -0.026275093370681596,
+          -0.10095559534234079,
+          0.0484054086009776
+        ]
+      ],
+      "heavy-burst": [
+        [
+          5.9812604046573545,
+          -7.851005657772503,
+          19.81352646708721
+        ],
+        [
+          0.078125,
+          -0.05279323222270749,
+          0.2090432322227075
+        ]
+      ]
+    },
+    "sim_timeline_sha256_excluding_host_clocks": "7c99c09ae4a26f20d12951841d2329b93d8972c98e9414519afca8b734fc2c2b"
+  },
+  "repeat": {
+    "recomputed": {
+      "cpu_runs": 512,
+      "cpu_arrivals": 16384,
+      "cpu_completions": 11880,
+      "cpu_tokens": 158206,
+      "cpu_steps": 97157,
+      "cpu_timeouts": 4504,
+      "sim_runs": 2560,
+      "sim_arrivals": 163840,
+      "sim_completions": 163836,
+      "sim_tokens": 2053460,
+      "sim_steps": 1276004,
+      "sim_timeouts": 4
+    },
+    "paired_cells": 336,
+    "capacity_violations": 0,
+    "R_minus_C_goodput_and_short_attainment": {
+      "azure": [
+        [
+          -1.1322967042689478,
+          -7.868742512890414,
+          5.604149104352519
+        ],
+        [
+          0.0007114139515455274,
+          -0.13230112701857843,
+          0.1337239549216695
+        ]
+      ],
+      "heavy-burst": [
+        [
+          0.24056578351560134,
+          -1.3643544065454438,
+          1.8454859735766467
+        ],
+        [
+          0.015624999999999998,
+          -0.010292477943085404,
+          0.0415424779430854
+        ]
+      ]
+    },
+    "sim_timeline_sha256_excluding_host_clocks": "7c99c09ae4a26f20d12951841d2329b93d8972c98e9414519afca8b734fc2c2b"
+  },
+  "same_simulated_trajectories": true
+}

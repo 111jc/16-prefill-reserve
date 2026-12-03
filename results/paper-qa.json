@@ -1,0 +1,120 @@
+{
+  "en": {
+    "pages": 4,
+    "letter_points": [
+      612,
+      792
+    ],
+    "labels": {
+      "eq:charge": "1",
+      "eq:reserve": "2",
+      "eq:memory": "3",
+      "eq:time": "4",
+      "eq:good": "5",
+      "fig:rates": "1",
+      "tab:main": "I",
+      "tab:mech": "II",
+      "tab:sim": "III"
+    },
+    "references": {
+      "kwon": "1",
+      "sarathi": "2",
+      "distserve": "3",
+      "song": "4",
+      "cheng": "5",
+      "stint": "6",
+      "stories": "7",
+      "splitwise": "8"
+    },
+    "sha256": "b56a9c74de0efe1b0755bb5da32ffed209565da1319eff4e15e5cbf501ba740b",
+    "fonts": [
+      "AKHCZK+CMMI9",
+      "BTKQHN+DejaVuSans-Oblique",
+      "BZIVMZ+TimesNewRomanPS-BoldItalicMT",
+      "CAFSZL+CMMI10",
+      "CJTTVH+DejaVuSans-Bold",
+      "DDIEWW+CMR10",
+      "DZGKAF+CMR6",
+      "FHVTPZ+DejaVuSans-Oblique",
+      "FKPJSN+CMMI7",
+      "FZDNHS+CMR8",
+      "GMNCLG+DejaVuSans",
+      "IHAIZV+TimesNewRomanPSMT",
+      "IXFAWU+TimesNewRomanPS-BoldMT",
+      "JAGKKY+CMEX10",
+      "KPXLOM+CMR7",
+      "NOMARO+CMSY7",
+      "PVTTLK+CMSY10",
+      "TQTHRL+TimesNewRomanPS-ItalicMT",
+      "UTACNV+CMMI8",
+      "VDVGTR+CMSY9",
+      "YEUUOC+CMR9"
+    ],
+    "text_chars_by_page": [
+      5179,
+      5763,
+      3612,
+      5118
+    ]
+  },
+  "zh": {
+    "pages": 4,
+    "letter_points": [
+      612,
+      792
+    ],
+    "labels": {
+      "eq:charge": "1",
+      "eq:reserve": "2",
+      "eq:memory": "3",
+      "eq:time": "4",
+      "eq:good": "5",
+      "tab:main": "I",
+      "tab:mech": "II",
+      "fig:rates": "1",
+      "tab:sim": "III"
+    },
+    "references": {
+      "kwon": "1",
+      "sarathi": "2",
+      "distserve": "3",
+      "song": "4",
+      "cheng": "5",
+      "stint": "6",
+      "stories": "7",
+      "splitwise": "8"
+    },
+    "sha256": "a0c31cb153b388f1ef1a21a344051938e470e0f57f313c4c49d633e3dcf77f76",
+    "fonts": [
+      "AKHCZK+KaiTi",
+      "BTKQHN+DejaVuSans-Oblique",
+      "BZIVMZ+SimSun",
+      "CAFSZL+CMMI9",
+      "CJTTVH+DejaVuSans-Bold",
+      "DDIEWW+CMSY9",
+      "DZGKAF+CMMI8",
+      "FHVTPZ+DejaVuSans-Oblique",
+      "FKPJSN+CMMI10",
+      "FZDNHS+CMR7",
+      "GJMHKB+CMR6",
+      "GMNCLG+DejaVuSans",
+      "IHAIZV+TimesNewRomanPSMT",
+      "IXFAWU+SimHei",
+      "JAGKKY+CMMI7",
+      "KPXLOM+CMEX10",
+      "NITCSQ+CMR8",
+      "NOMARO+CMSY10",
+      "PVTTLK+CMR10",
+      "TQTHRL+TimesNewRomanPS-BoldMT",
+      "UTACNV+CMSY7",
+      "VDVGTR+CMR9",
+      "YEUUOC+TimesNewRomanPS-ItalicMT"
+    ],
+    "text_chars_by_page": [
+      2386,
+      2845,
+      1864,
+      1712
+    ]
+  }
+}

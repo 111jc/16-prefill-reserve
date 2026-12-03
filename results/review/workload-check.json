@@ -1,0 +1,66 @@
+{
+  "split_overlap": {
+    "history-cal": {
+      "source_rows": 0,
+      "exact_prompts": 0
+    },
+    "history-dev": {
+      "source_rows": 0,
+      "exact_prompts": 0
+    },
+    "history-test": {
+      "source_rows": 0,
+      "exact_prompts": 0
+    },
+    "cal-dev": {
+      "source_rows": 0,
+      "exact_prompts": 0
+    },
+    "cal-test": {
+      "source_rows": 0,
+      "exact_prompts": 0
+    },
+    "dev-test": {
+      "source_rows": 0,
+      "exact_prompts": 0
+    }
+  },
+  "shapes": {
+    "light": {
+      "mean_input": 24,
+      "mean_output": 12,
+      "support_input": [
+        16,
+        32
+      ],
+      "support_output": [
+        8,
+        16
+      ],
+      "correlation": 0.5
+    },
+    "heavy": {
+      "mean_input": 24,
+      "mean_output": 12,
+      "support_input": [
+        8,
+        72
+      ],
+      "support_output": [
+        4,
+        36
+      ],
+      "correlation": 0.3333333333333333
+    }
+  },
+  "same_decision_prefix_steps": {
+    "native": 4,
+    "fixed": 4,
+    "sarathi": 4,
+    "deadline": 4,
+    "free": 4,
+    "class": 4,
+    "slots": 4,
+    "reserve": 4
+  }
+}

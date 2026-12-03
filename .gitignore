@@ -1,0 +1,12 @@
+.work/
+__pycache__/
+*.pyc
+formal/.lake/
+reproductions/
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.xdv
+*.partial
+

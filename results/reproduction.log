@@ -1,0 +1,33 @@
+2f1e5b666d4e3055fdbba98598ce2ec307767b9064e03e2fa46676dbcc7d0bf8 azure-source.csv
+b0a507e7ad0f626624f17112325e66691f9076d622e1d3274d103d00299f2696 stories260K.bin
+{
+  "enumerated": 108800,
+  "development_output_requests": 64,
+  "preempts": {
+    "native": 2,
+    "fixed": 2,
+    "sarathi": 2,
+    "deadline": 2,
+    "free": 1,
+    "class": 1,
+    "slots": 2,
+    "reserve": 1
+  },
+  "boundary": [
+    "allocator reuse",
+    "future exhaustion",
+    "timeout",
+    "refusal",
+    "fixed means",
+    "hidden stop",
+    "one-token output"
+  ]
+}
+'Reserve.pickedFits' depends on axioms: [propext]
+'Reserve.currentBatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+10530 Lean/Python guard and choice comparisons passed.
+test-cpu source rows 256 input upper clips 54 output upper clips 25
+test-sim source rows 512 input upper clips 103 output upper clips 54
+Weights b0a507e7ad0f626624f17112325e66691f9076d622e1d3274d103d00299f2696 Azure 2f1e5b666d4e3055fdbba98598ce2ec307767b9064e03e2fa46676dbcc7d0bf8
+Recomputed all 3,072 run summaries, paired intervals, frontiers and paper tables.
+Primary superiority criterion passed: False

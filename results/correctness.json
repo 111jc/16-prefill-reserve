@@ -1,0 +1,23 @@
+{
+  "enumerated": 108800,
+  "development_output_requests": 64,
+  "preempts": {
+    "native": 2,
+    "fixed": 2,
+    "sarathi": 2,
+    "deadline": 2,
+    "free": 1,
+    "class": 1,
+    "slots": 2,
+    "reserve": 1
+  },
+  "boundary": [
+    "allocator reuse",
+    "future exhaustion",
+    "timeout",
+    "refusal",
+    "fixed means",
+    "hidden stop",
+    "one-token output"
+  ]
+}

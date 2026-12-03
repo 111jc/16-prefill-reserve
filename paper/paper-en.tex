@@ -1,0 +1,94 @@
+\documentclass[conference]{IEEEtran}
+\newif\ifcn\cnfalse
+\input{style}
+\input{common}
+\begin{document}
+\title{Does Reserving KV Pages Improve Deadline-Aware Chunked Prefill?}
+\author{\IEEEauthorblockN{Jiacong Liang}\IEEEauthorblockA{Research report, v1.0.0, 3 December 2026}}
+\maketitle
+\begin{abstract}
+In a memory-constrained inference server, a prompt chunk can meet the next decode deadline and still consume the page needed for a later token. We test whether updating a cache reserve from historical remaining-length quantiles increases requests per second that meet both first-token and streaming latency limits. A paged CPU decoder serves matched open-loop arrivals with seven baseline policies and one proposed policy. In the original CPU session at 100 offered requests/s on the high-dispersion burst stream, the proposed policy achieves \Greserve{} compliant requests/s against \Gclass{} for the strongest development baseline. The paired difference is $\Diff$ (95\% interval $[\Lower,\Upper]$). A clean-environment remeasurement on the same burst traces gives $\ReviewDelta$ $[\ReviewLo,\ReviewHi]$ req/s. On the original scaled public conversation trace the difference is $\AzDiff$ requests/s. In the original session, the observed burst-stream capacity point rises from \HeavyBase{} to \HeavyCap{} offered requests/s at 90\% attainment. The original comparison misses both the predeclared throughput and short-request criteria. The repeat also misses the throughput criterion. A verified single-batch capacity bound and a simulation across memory budgets delimit what these measurements support.
+\end{abstract}
+\begin{IEEEkeywords}
+language model serving, KV cache, chunked prefill, goodput, inter-token latency
+\end{IEEEkeywords}
+
+\section{Introduction}
+An online server can admit a long prompt a few tokens at a time while short requests continue decoding. Two resources constrain each such admission. The mixed batch must finish before the next streamed token is due, and every participating request needs somewhere to store its new keys and values. The former can be predicted from an iteration profile. The latter depends both on page boundaries and on how long the unfinished streams will live. Reclaiming a page by evicting a request pushes part of its past work into a future batch.
+
+We study one decision at a single colocated server: how many tokens of the oldest pending prefill to issue after allocating the next decode tokens. Our treatment updates a capped page reserve when a request survives beyond a given generated length. A simpler rival estimates total output once by prompt class and subtracts progress. A separate control limits the number of resident requests. These comparisons distinguish the value of updating a forecast from the value of leaving any headroom. All arriving requests contribute to the service objective, including those that wait through the end of the arrival window.
+
+\section{Related Work}
+PagedAttention supplies the block abstraction and permits allocation as a sequence grows \cite{kwon}. Sarathi-Serve mixes decode work with bounded prompt chunks \cite{sarathi}. DistServe studies throughput under joint prompt and token-latency targets with a different placement of the two phases \cite{distserve}. SLOWeave chooses the largest chunk that fits the earliest next-token deadline using a profiled iteration time \cite{song}. We implement that decision on the common CPU runtime and a finite candidate set. Its published accelerator throughput is outside this comparison.
+
+Class-specific reservation under uncertain output lengths is already part of robust KV provisioning \cite{cheng}. Our per-class comparator isolates that idea at one server, without the paper's cluster routing or parallelism optimization. Stint uses estimates from decoding hidden states for victim selection and preserves work across preemption \cite{stint}. Here all policies have identical victim selection and replay paths. The quantity under test is the extra value of conditioning a page reserve on survival within a prompt class at each mixed-batch opportunity.
+
+\section{Method}
+\subsection{From a token forecast to physical pages}
+A block stores $B=8$ token positions for all layers of one sequence. Let $K$ be the pool size, $F$ the actual number of free blocks, $I$ the active decoders, and $x_i$ the number of cached input positions of request $i$. Adding $c$ tokens costs
+\eqcharge
+Growth within the last partially used block costs zero. Each active decoder takes one input token this round, so $D=\sum_{i\in I}A(x_i,1)$. If $D>F$, the common allocator evicts the newest resident with cached state and rereads the snapshot until decode fits. On readmission it rebuilds the lost prompt and output prefix in chunks. Previously streamed IDs are retained and never emitted twice.
+
+The scheduler sees prompt-length class ($\le24$ or $>24$ tokens), generated count $g_i$, and time of last emission $\ell_i$. For each active request, $q_i$ is the nearest-rank quantile of $L-g_i$ among historical outputs of length $L>g_i$ in its class. An empty class tail falls back to the pooled tail and then to the model context bound. A driver outside the scheduler controls the hidden target length. The first output is emitted by the final prompt chunk, so after the mandatory decode at most $q_i-1$ more input positions are forecast. The reserve in blocks is
+\eqreserve
+The cap $\alpha$ limits waiting caused by conservative forecasts. The class baseline uses $\max(1,Q(L\mid\text{class})-g_i)$ with the same rounding and cap. The free-block ablation holds a fixed fraction of total blocks, clipped to remaining free blocks, whenever a decode is active.
+
+\subsection{Admission and its guarantee}
+For the oldest pending prefill $p$, try chunks $64,\allowbreak32,\allowbreak16,\allowbreak8,\allowbreak4,\allowbreak2,\allowbreak1$, clipped to the work left and the common total-token budget. At time $t$, accept the largest candidate satisfying
+\eqadmit
+Here $\tau$ is the ITL limit, $\widehat T$ is the monotone upper-profile estimate and $m$ is a development-selected multiplier. With no active decoder the time guard is vacuous. Failure to fit a positive chunk yields decode-only service. The loop owns the allocation snapshot through commit.
+
+With $K=\mathrm{used}+F$ and $D+H\le F$, a passing choice leaves at least $H$ pages. A zero choice also fits. The Lean proof inducts over the ordered list of page charges, including the empty list, and discharges the accounting with natural-number arithmetic. A two-free-page example consumes one page for decode and one for prefill. The very next step may require a third. The proof bounds the issued batch. Future eviction, prediction accuracy and latency are measured separately.
+
+\section{Experimental Setup}
+\subsection{Runtime, arrival streams and splits}
+We run greedy Stories260K \cite{stories} on an AZW SER8 with an AMD Ryzen 7 8845HS, Windows 11 build 26200, Python 3.13 and NumPy 2.5.4. The five-layer model has width 64, eight query heads and four KV heads. Our NumPy engine batches dense projections, applies causal attention over physical page tables, and runs one BLAS thread. FP32 checkpoint weights are evaluated in FP64. The primary pool occupies 320 KiB. Wall-clock timestamps include scheduling, mixed inference, queueing, and replay. The engine makes one pending prefill eligible per iteration, with a common ceiling of 64 tokens, 16 resident requests, 128 unfinished arrivals and a 900 ms timeout.
+
+The two bounded, low- and high-dispersion synthetic streams have exactly 24 prompt and 12 output tokens on average in each shuffled group of eight. Low-dispersion supports are $\{16,32\}$ and $\{8,16\}$. High-dispersion supports are $\{8,72\}$ and $\{4,36\}$, with the upper value in one quarter of requests in each marginal. Smooth arrivals have normalized exponential gaps. Burst arrivals multiply the first six gaps of each group by 0.12 and the last two by 3.64 before normalizing to the same offered rate. For each seed both profiles share arrival times. The joint prompt/output mix also changes, so their contrast cannot isolate a distributional tail effect. The third source is the CC BY 4.0 Azure conversation trace released with Splitwise \cite{splitwise}. We preserve chronological gaps up to one rate multiplier, divide prompt and output lengths by 32 and 8, round up, then clip to $[4,80]$ and $[2,40]$. Model inputs are synthetic token IDs. The Azure experiment replays transformed length and arrival information.
+
+We fit on 1,536 historical requests and calibrate on 960 other requests. Among surviving requests at $g=1,4,8,16,32$, the lowest grid quantile reaching 90\% empirical coverage is 0.70 (\CalCov\% over 2,657 observations). Timing uses 12 samples per nonempty grid cell with cached contexts of 16, 40 and 72. The controller reads monotone p90 estimates; the simulator advances by the monotone median. The CPU measures each batch directly. The pilot uses development seed 201. No held-out seed enters profiling, calibration or selection. Public-trace windows come from disjoint chronological bands across splits.
+
+\subsection{Comparisons and predeclared endpoints}
+Native (N) uses a fixed total budget of 64. Fixed (X) selects a fixed prefill cap; Sarathi-style (S) charges decodes against a tuned total budget. Both selected 24. Deadline (D) selects a chunk by deadline with $m=1$. Slot-only (L) adds a two-resident cap to D. Free (F), class (C) and conditional reserve (R) add the respective page guards to D. Their selected cap fractions are 0.25, 0.50 and 0.50. Every adjustable family receives three settings on the same development cells. C achieved the highest development goodput among the seven comparators. Code, cost profile, selection and thresholds were frozen before the independent CPU and simulator runs.
+
+For request $j$, $T_j$ is arrival-to-first-token latency and $U_j$ is the nearest-rank p95 of its consecutive emission gaps (zero for a single token). Both are in ms. With $N$ offered requests, rate $\lambda$ and last terminal time $t_{\rm last}$ in seconds from trace start, the primary endpoint is
+\eqgood
+A rejected, timed-out or capacity-failed request contributes zero. Total throughput uses all completions over the same horizon. Reported tail latencies are run-level p95s over completions, averaged over runs; the ITL column is the p95 of the per-request $U_j$. The supported grid rate requires at least 90\% pooled attainment at that rate and every smaller tested rate.
+
+The CPU crosses two streams with 30, 65, 100 and 140 req/s, eight matched seeds and randomized policy order inside each cell (32 requests/run). Simulation uses 64 requests/run, all four synthetic combinations plus Azure, and pools of 16 and 48 pages. The single primary comparison is the CPU high-dispersion burst stream, 16 pages, 100 req/s. Superiority requires a paired two-sided 95\% Student-$t$ lower bound above 3 compliant req/s, a short-prompt attainment lower bound at least $-2$ percentage points, matching outputs, and positive mean gains over every held-out baseline. Eight matched seed blocks are the units of inference. Intervals describe this finite generator and host. The protocol has a local freeze record.
+
+\section{Results and Discussion}
+\mainTable
+\mechTable
+\rateFigure
+\subsection{Goodput and capacity}
+Table~\ref{tab:main} gives all baseline values. R exceeds C by $\Diff$ compliant req/s ($\Rel\%$), with a paired interval of $[\Lower,\Upper]$. The strongest alternative by test mean, F, reaches \AltG{} req/s. The R--F difference is $\AltD$ $[\AltL,\AltH]$ req/s. For short prompts the R--C attainment difference is $\ShortDiff$ percentage points $[\ShortL,\ShortH]$. Both lower bounds in the primary decision fall below their prespecified thresholds. R and C deliver \OutR{} and \OutC{} output tokens/s, respectively.
+
+On the original high-dispersion burst CPU grid the 90\% boundary rises from \HeavyBase{} (C) to \HeavyCap{} (R). A descriptive paired seed bootstrap gives a grid-difference interval of $[-30,70]$ req/s, coding failure at the smallest point as zero. On Azure, the boundary is \AzCap{} for both. At 100 req/s on that trace R achieves \AzG{} and C \AzBase{}, a difference of $\AzDiff$ $[\AzLo,\AzHi]$ req/s. Fig.~\ref{fig:rates} shows how the two workloads diverge as offered load increases.
+
+\subsection{Where the pages go}
+Table~\ref{tab:mech} reports time-weighted decoding concurrency over busy iterations, mean pages held per iteration, and mean evictions and replayed tokens per run. The two-slot control limits concurrency more aggressively than R. R serves slightly more active decoders than C at the primary point, with a shorter p95 time to first service. The observations are compatible with avoiding some expensive replays. F has fewer evictions than R yet lower mean goodput; minimizing eviction count alone does not optimize this joint latency objective.
+
+With a prefill pending, R's uncapped residual quantiles cover \CovR\% of observed active-request residuals versus \CovC\% for C. After clipping the reserve, R covers the entire realized future page growth of the current decode set on \HeldCov\% of positive-growth opportunities, evaluated offline without crediting future releases. In practice \EvictR\% of primary R requests suffer a preemption and \SLOFail\% miss a latency limit. These are three different denominators. Median decision-plus-input-preparation times, averaged over runs, are \PhaseR{} and \PhaseC{} microseconds for R and C. Length calibration, profiling and simulated tuning cost \CalTime, \ProfTime{} and \TuneTime{} seconds; timed CPU test runs sum to \WallCPU{} seconds.
+
+\simTable
+\subsection{Sensitivity and verification}
+Table~\ref{tab:sim} uses LS/LB for low-dispersion smooth/bursty and HS/HB for high-dispersion smooth/bursty, and AZ for Azure. At 16 pages the largest simulated R--C difference occurs on the high-dispersion burst stream. At 48 pages all five simulated differences at 100 req/s vanish. In the original session, four simulated requests timed out across the grid and all CPU requests completed, including late ones. The raw records retain every terminal status and token timestamp.
+
+All \TokenChecks{} emitted CPU IDs across \OutputChecks{} scheduled request instances match a serial unscheduled run. For the 512 distinct stream/seed requests, a separately compiled, tokenwise author implementation in FP32 agrees on all \OracleTokens{} IDs. An independent bitmap count gives 108,800 allocation checks; 10,530 comparisons match the Lean decision and Python guard. Every one of the \AllSteps{} CPU and simulated iteration records satisfies the current-batch bound. No throughput claim follows from this proof.
+
+\subsection{Independent timing session}
+The final review reran all eight policies with the same weights, test traces, thresholds and archived cost profile in a clean Python environment. At the original primary point R and C reached \ReviewR{} and \ReviewC{} compliant req/s, a paired difference of $\ReviewDelta$ $[\ReviewLo,\ReviewHi]$. On Azure the corresponding estimates were \ReviewAZR{} and \ReviewAZC{}, with a difference of $\ReviewAZDiff$ $[\ReviewAZLo,\ReviewAZHi]$. Neither passed the 90\% grid threshold at the lowest burst-stream load in this session. Of \ReviewOffered{} offered CPU requests, \ReviewDone{} finished. All \ReviewTokens{} emitted IDs, including timeout prefixes, matched serial decoding. A post-session probe put median 32-token prefill time without active decodes at \ReviewProfile{} ms versus \OriginalProfile{} ms originally. The host was shared. The cause of the timing drift was not measured. We report the sessions separately.
+
+\section{Limitations}
+This is one small model, one CPU implementation, eight short matched runs per cell and an imposed stop length. The two-class forecast has little information about prompt semantics; it can deteriorate as the length mix shifts. The public trace has no original prompts. Length scaling and clipping discard deployment-scale extremes. The CPU and simulator share an allocator and a timing profile, and their sample sizes differ. The simulator cannot quantify GPU kernels, host-to-device overhead, contention from other processes, thermal drift or long-window steady-state capacity. Further GPU testing is specified in the artifact. The bounded synthetic profiles each have two length levels. The class comparator implements a local reservation principle, and the deadline and Sarathi-style variants share the local executor; no upstream serving product was timed.
+
+\newpage
+\section{Conclusion}
+Conditioning the reserve on how long a request has survived yields a favorable but imprecise CPU goodput estimate on tight, bursty traffic. The public-trace estimate changes sign. The repeat also fails to establish superiority. The experiments establish batch feasibility and output equivalence, and identify a memory-pressure regime for further testing. They leave a reliable throughput improvement at equal latency unconfirmed.
+\section*{Contributions and AI assistance}
+Jiacong Liang specified the research question, comparison requirements and release. OpenAI Codex assisted with implementation, experimental execution, Lean formalization, drafting, translation and verification.
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}
+

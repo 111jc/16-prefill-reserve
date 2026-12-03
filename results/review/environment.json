@@ -1,0 +1,20 @@
+{
+  "python": "3.13.13",
+  "numpy": "2.5.4",
+  "system": "Windows-11-10.0.26200-SP0",
+  "cpu": "AMD Ryzen 7 8845HS",
+  "isolated_venv": true,
+  "clean_install_index": "https://pypi.org/simple",
+  "binary_comparisons": {
+    "_multiarray_umath.cp313-win_amd64.pyd": {
+      "original_sha256": "f37332834048e3aef93a33ff53f558a319cad12009defb2231ee1ba4aa6105d8",
+      "clean_sha256": "f37332834048e3aef93a33ff53f558a319cad12009defb2231ee1ba4aa6105d8"
+    },
+    "libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll": {
+      "original_sha256": "ed4f167a5330424524f45258e7ca2c8d7f03c0cba1f30ee4985553ac1f88ecf8",
+      "clean_sha256": "ed4f167a5330424524f45258e7ca2c8d7f03c0cba1f30ee4985553ac1f88ecf8"
+    }
+  },
+  "session_time_local_date": "2026-12-03",
+  "openblas_threads": 1
+}

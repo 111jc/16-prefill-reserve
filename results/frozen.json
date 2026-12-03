@@ -1,0 +1,42 @@
+{
+  "settings": {
+    "block": 8,
+    "queue": 128,
+    "slots": 16,
+    "timeout_ms": 900,
+    "ttft_ms": 85,
+    "itl_ms": 6,
+    "margin": 1.0
+  },
+  "chosen": {
+    "native": 64,
+    "fixed": 24,
+    "sarathi": 24,
+    "deadline": 1.0,
+    "free": 0.25,
+    "class": 0.5,
+    "slots": 2,
+    "reserve": 0.5
+  },
+  "challenger": "class",
+  "dev_means": {
+    "native": 46.075493192904226,
+    "fixed": 74.32206830770157,
+    "sarathi": 72.57549746654321,
+    "deadline": 82.11613678989917,
+    "free": 86.7221902653239,
+    "class": 88.14556343694699,
+    "slots": 86.5674103359229
+  },
+  "protocol_sha": "3fafa64d21450f5eb08f530da15793c92c4df624c6c2134ecdf09187f653ca18",
+  "profile_sha": "cbe93cbc0c65dbcbb5eb0aeb1d337262c643799a84e6cf507c7639ae0e779d51",
+  "calibration_tau": 0.7,
+  "dev_seconds": 2.3003041000047233,
+  "code_sha": {
+    "engine.py": "6b648bb713a976e20b2a62d8f2f56e632d55366cd43dd4e58895047263411038",
+    "experiment.py": "54c751050193b375cb6ded515ca756299f34bd3035451ae4a8dd62b27cc538d7",
+    "model.py": "4cba6004ee3abbdf7827c5e099be47d21ce160a7a49af54bf0f5b30ac253acf3",
+    "policy.py": "559459d8d180a9076d92f93cf47f77b09e16fdcad79ed1ba3b1c22a852255b95",
+    "workload.py": "600e062f829cf41564f28ab371505693dc87ecf33db3c5f3bb590af783189837"
+  }
+}

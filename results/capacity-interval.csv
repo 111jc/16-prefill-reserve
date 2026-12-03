@@ -1,0 +1,7 @@
+stream,policy,point,lo,hi,sentinel_count
+heavy-burst,reserve,65,0,100,957
+heavy-burst,class,30,0,65,1024
+heavy-burst,difference,35,-30,70,
+azure,reserve,65,30,100,0
+azure,class,65,65,100,0
+azure,difference,0,-35,0,

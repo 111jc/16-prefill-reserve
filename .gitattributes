@@ -1,0 +1,6 @@
+# Preserve the original bytes of hash-locked experimental inputs and sources.
+* -text
+*.pdf binary
+*.bin binary
+*.gz binary
+

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Cite the version of the reproducibility package that you used. The English and Chinese reports describe the same study."
+type: software
+title: "Does Reserving KV Pages Improve Deadline-Aware Chunked Prefill? Reproducibility Package"
+authors:
+  - family-names: Liang
+    given-names: Jiacong
+version: v1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/111jc/16-prefill-reserve"
+url: "https://github.com/111jc/16-prefill-reserve/releases/tag/v1.0.0"
+abstract: "A reproducible CPU serving study comparing conditional KV-page reservation with seven baselines under joint first-token and inter-token latency limits. Includes a bilingual research report, held-out measurements, trace-driven simulations, independent output checks and a Lean 4 proof of current-batch capacity. Original software is MIT licensed. The papers and original figures are CC BY 4.0. Third-party materials retain their documented licenses."
+keywords:
+  - language model serving
+  - KV cache
+  - chunked prefill
+  - goodput
+  - reproducibility
+  - Lean 4
+
